@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+streamlit
+pdfplumber
+PyMuPDF
+python-docx
+spacy
+nltk
+sentence-transformers
+openpyxl
+python-dotenv
+bcrypt
+GROQ_API_KEY
